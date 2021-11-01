@@ -1,8 +1,8 @@
-Welcome to the GenerateWord-OpenXML-master wiki!
 ตัวอย่างทำการ merge table
-//=============================================================================================
-            var pmp = new List<PikunTableCellProperties>();
-            var t = new List<PikunTableGrid>();
+//========================================
+           
+ var pmp = new List<PikunTableCellProperties>();
+ var t = new List<PikunTableGrid>();
 
             pmp.Add(new PikunTableCellProperties
             {
@@ -126,4 +126,4 @@ Welcome to the GenerateWord-OpenXML-master wiki!
                     table_grid = t
                 }
             });
-//=============================================================================================
+//========================================
