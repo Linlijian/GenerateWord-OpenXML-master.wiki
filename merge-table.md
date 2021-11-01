@@ -31,8 +31,7 @@
                 rId = 13,
                 text = "MERGE",
                 prop = new string[] { Pikun.paragraphBold },
-                grid_span = 2,
-                vertical_merge = true
+                grid_span = 2
             });           
             t.Add(new PikunTableGrid
             {
